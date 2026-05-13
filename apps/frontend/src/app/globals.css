@@ -2,37 +2,37 @@
 @import "tw-animate-css";
 
 :root {
-  --background: #EDEDF5;
-  --foreground: #010507;
+  --background: #F9FAFB;
+  --foreground: #111827;
   --card: #FFFFFF;
-  --card-foreground: #010507;
-  --primary: #010507;
-  --primary-foreground: #FFFFFF;
-  --secondary: #BEC2FF;
-  --secondary-foreground: #010507;
-  --muted: #F7F7F9;
-  --muted-foreground: #57575B;
-  --accent: #BEC2FF;
-  --accent-foreground: #010507;
-  --destructive: #FA5F67;
+  --card-foreground: #111827;
+  --primary: #111827;
+  --primary-foreground: #F9FAFB;
+  --secondary: #F3F4F6;
+  --secondary-foreground: #111827;
+  --muted: #F3F4F6;
+  --muted-foreground: #6B7280;
+  --accent: #E5E7EB;
+  --accent-foreground: #111827;
+  --destructive: #EF4444;
   --destructive-foreground: #FFFFFF;
-  --border: #DBDBE5;
+  --border: #E5E7EB;
   --input: #FFFFFF;
-  --ring: rgba(190, 194, 255, 0.6);
-  --chart-1: #BEC2FF;
-  --chart-2: #85ECCE;
-  --chart-3: #3D92E8;
-  --chart-4: #FFAC4D;
-  --chart-5: #FFF388;
+  --ring: #D1D5DB;
+  --chart-1: #3B82F6;
+  --chart-2: #10B981;
+  --chart-3: #F59E0B;
+  --chart-4: #6366F1;
+  --chart-5: #EC4899;
   --radius: 0.75rem;
   --sidebar: #FFFFFF;
-  --sidebar-foreground: #010507;
-  --sidebar-primary: #010507;
+  --sidebar-foreground: #111827;
+  --sidebar-primary: #111827;
   --sidebar-primary-foreground: #FFFFFF;
-  --sidebar-accent: #BEC2FF;
-  --sidebar-accent-foreground: #010507;
-  --sidebar-border: #DBDBE5;
-  --sidebar-ring: rgba(190, 194, 255, 0.6);
+  --sidebar-accent: #F3F4F6;
+  --sidebar-accent-foreground: #111827;
+  --sidebar-border: #E5E7EB;
+  --sidebar-ring: #D1D5DB;
 }
 
 @theme inline {
